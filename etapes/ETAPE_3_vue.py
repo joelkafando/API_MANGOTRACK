@@ -1,5 +1,6 @@
 # ETAPE 3 : la vue. Elle CHOISIT LE CODE HTTP.
 # DRF repond 400 par defaut aux donnees invalides ; notre contrat dit 422.
+
 @api_view(["GET", "POST"])
 def acheteurs(request):
     if request.method == "POST":

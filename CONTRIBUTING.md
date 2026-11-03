@@ -11,7 +11,7 @@ Merci de le lire avant votre première contribution.
 
 ```bash
 git clone https://github.com/joelkafando/API_MANGOTRACK.git
-cd S2_demo_django
+cd S2_demo_django (Attention le dossier et le sous dossier a le meme non donc vous acceder au S2_demo_django)
 ```
 
 ### Créer et activer l'environnement virtuel
