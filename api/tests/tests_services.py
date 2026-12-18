@@ -28,7 +28,7 @@ class CalculerStocksTest(TestCase):
                  poids_kg=50,
                  sens="entree"
               )
-       # Si tout fonctionne correctement alors la calcul_stock devrait donner 150 kg
+       # Si tout fonctionne correctement alors la calcul_stock devrait donner 100 kg
        self.assertEqual(
           services.calculer_stock(self.producteur.id), 100
        )
